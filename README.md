@@ -2,6 +2,10 @@
 
 A simple full-stack web application for managing product inventory with a React frontend, FastAPI backend, and SQLite database. Prices are displayed in Indian Rupees (₹).
 
+## 📸 Screenshot
+
+![Product Catalogue app screenshot](docs/screenshot.png)
+
 ## 📁 Project Structure
 
 ```
